@@ -134,7 +134,9 @@ Dot went live only after passing a set of real-world checks:
 
 ## Want your own Dot?
 
-Dot was built for my business, and the same approach works for others: your own assistant with its own name, character and colours, trained only on your approved services, starting prices and rules, with the same privacy and consent standards. It is added to the website you already have.
+Dot was built for my business, and the same approach works for others: your own assistant with its own name, character, colours, personality, voice and waiting effect, configured only with your approved services, starting prices and rules, with the same privacy and consent standards. It is added to the website you already have. No rebuild needed.
+
+Dot is the first assistant from VioPop, my studio for friendly AI assistants for small businesses.
 
 I'm currently taking on a small number of founding clients.
 
