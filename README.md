@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1><img src="media/dot-wave.png" width="64" height="64" align="absmiddle" alt="Dot waving hello"> Meet Dot</h1>
+<h1><img src="media/dot-wave-v2.png" width="64" height="64" align="absmiddle" alt="Dot waving hello"> Meet Dot</h1>
 
 **A friendly AI assistant for a small business website.**
 Dot answers questions, shares starting prices, asks about your business and helps visitors book a call, with clear boundaries and privacy built in.
@@ -27,7 +27,7 @@ Dot is that assistant. He lives on my own website, and he is the working proof o
 This page shows the decisions behind Dot, how he was built and tested, and what he looks like in use. The code, the rules he follows and the server behind him stay private.
 
 <div align="center">
-<img src="media/dot-hello.gif" width="420" alt="Dot hops, waves and says: Hi! I'm Dot. Got a question about your numbers?">
+<img src="media/dot-hello-v2.gif" width="420" alt="Dot hops, waves and says: Hi! I'm Dot. Got a question about your numbers?">
 </div>
 
 ---
@@ -98,7 +98,7 @@ Dot works with a keyboard and on any screen size, and the text meets contrast st
 <table>
 <tr>
 <td align="center"><img src="media/dot-before.jpg" width="260" alt="The earlier Dot, drawn in code"><br><sub>Before: drawn in code</sub></td>
-<td align="center"><img src="media/dot-after.jpg" width="260" alt="Today's illustrated Dot, waving"><br><sub>Now: an illustrated character</sub></td>
+<td align="center"><img src="media/dot-after-v2.jpg" width="260" alt="Today's illustrated Dot, waving"><br><sub>Now: an illustrated character</sub></td>
 </tr>
 </table>
 
@@ -106,15 +106,15 @@ Dot works with a keyboard and on any screen size, and the text meets contrast st
 
 <table>
 <tr>
-<td align="center"><img src="media/state-hello.jpg" width="170" alt="Dot waving"><br><b>Says hello</b><br><sub>A hop and a wave</sub></td>
-<td align="center"><img src="media/state-blink.jpg" width="170" alt="Dot blinking"><br><b>Feels alive</b><br><sub>An occasional blink</sub></td>
+<td align="center"><img src="media/state-hello-v2.jpg" width="170" alt="Dot waving"><br><b>Says hello</b><br><sub>A hop and a wave</sub></td>
+<td align="center"><img src="media/state-blink-v2.jpg" width="170" alt="Dot blinking"><br><b>Feels alive</b><br><sub>An occasional blink</sub></td>
 <td align="center"><img src="media/state-working.jpg" width="170" alt="Dot holding a tablet with a rising chart"><br><b>Works it out</b><br><sub>Chart bars rise while he checks</sub></td>
 <td align="center"><img src="media/state-calm.jpg" width="170" alt="Dot in a calm, still thinking pose"><br><b>Calm mode</b><br><sub>For visitors who prefer less motion</sub></td>
 </tr>
 </table>
 
 <div align="center">
-<img src="media/dot-magic.gif" width="460" alt="Dot is checking: sparkles appear, the chart bars rise and an arrow draws upward">
+<img src="media/dot-magic-v2.gif" width="460" alt="Dot is checking: sparkles appear, the chart bars rise and an arrow draws upward">
 </div>
 
 ---
