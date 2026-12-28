@@ -7,11 +7,11 @@ Dot answers questions, shares starting prices, asks about your business and help
 
 [See Dot live on gabrielaolivera.nz](https://gabrielaolivera.nz) · [Book a 20-minute call](https://cal.com/gabrielaolivera/intro) · [hello@gabrielaolivera.nz](mailto:hello@gabrielaolivera.nz)
 
-<a href="media/meet-dot-video.mp4"><img src="media/video-poster.jpg" width="360" alt="Meet Dot: watch the 40-second video"></a>
-
-<sub>Watch the 40-second video (sound on). Subtitles: <a href="media/meet-dot-video.srt">meet-dot-video.srt</a></sub>
-
 </div>
+
+https://github.com/user-attachments/assets/4f70004c-974b-4612-b431-b280a3fb38c4
+
+<div align="center"><sub>Meet Dot in 40 seconds (turn the sound on). Subtitles: <a href="media/meet-dot-video.srt">meet-dot-video.srt</a></sub></div>
 
 ---
 
