@@ -10,7 +10,7 @@ Dot answers questions, shares starting prices, asks about your business and help
 </div>
 
 <div align="center">
-<video src="https://github.com/user-attachments/assets/0c3e7d03-a959-4d3c-b603-bd0831e83295" width="400" controls></video>
+<video src="https://github.com/user-attachments/assets/3803ee12-85c2-494e-be38-faf269ee59ad" width="400" controls></video>
 <br><sub>Meet Dot in 40 seconds (turn the sound on). Subtitles: <a href="media/meet-dot-video.srt">meet-dot-video.srt</a></sub>
 </div>
 
