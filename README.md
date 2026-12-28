@@ -1,6 +1,6 @@
 <div align="center">
 
-# Meet Dot
+<h1><img src="media/dot-wave.png" width="64" height="64" align="absmiddle" alt="Dot waving hello"> Meet Dot</h1>
 
 **A friendly AI assistant for a small business website.**
 Dot answers questions, shares starting prices, asks about your business and helps visitors book a call, with clear boundaries and privacy built in.
@@ -9,9 +9,10 @@ Dot answers questions, shares starting prices, asks about your business and help
 
 </div>
 
-https://github.com/user-attachments/assets/4f70004c-974b-4612-b431-b280a3fb38c4
-
-<div align="center"><sub>Meet Dot in 40 seconds (turn the sound on). Subtitles: <a href="media/meet-dot-video.srt">meet-dot-video.srt</a></sub></div>
+<div align="center">
+<video src="https://github.com/user-attachments/assets/4f70004c-974b-4612-b431-b280a3fb38c4" width="400" controls></video>
+<br><sub>Meet Dot in 40 seconds (turn the sound on). Subtitles: <a href="media/meet-dot-video.srt">meet-dot-video.srt</a></sub>
+</div>
 
 ---
 
