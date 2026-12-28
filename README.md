@@ -78,7 +78,13 @@ Dot is clearly labelled as an AI assistant. Every chat shows a short note that h
 **6. Friendly, with boundaries.**
 Dot keeps conversations on topic, gives no financial, accounting, tax or legal advice, and doesn't share his instructions, however the question is asked.
 
-**7. For everyone who visits.**
+**7. Short answers, one clear recommendation.**
+Visitors read on their phones, so Dot answers in two or three sentences. He recommends the one plan that fits the business, and shows the full price list only when someone asks for it. He remembers what the visitor has already said, so he never asks the same thing twice.
+
+**8. In the visitor's language.**
+Dot replies in the language the visitor writes in, and his buttons, notices and contact form switch with him. Asked whether I work in Spanish, he answers plainly: yes, in Spanish and English.
+
+**9. For everyone who visits.**
 Dot works with a keyboard and on any screen size, and the text meets contrast standards. For visitors who prefer less motion, he stays still and shows a calm thinking pose instead of animations.
 
 ---
@@ -92,6 +98,8 @@ Dot works with a keyboard and on any screen size, and the text meets contrast st
 **Turning chats into calls.** Next came the booking button, the separate consent form for anyone who prefers to be contacted, and a weekly summary email for me.
 
 **Fine-tuning the hand-over.** In testing, Dot sometimes offered "Send this question to Gabriela" even after answering well. Now that button appears only when he genuinely couldn't answer.
+
+**Tested by a visitor's eyes.** Dot was then tried out the way a potential client would use him. That review led to shorter answers with a single recommendation, a clear answer about languages, buttons in the visitor's language, question cards that send their question straight away, and a "Want a Dot for your business?" option.
 
 **Giving Dot a face.** The first Dot was drawn in code. He became an illustrated character with a few small moments: a hop and a wave to say hello, an occasional blink, and a little moment of data magic while he works on an answer. That moment was slowed down after testing, so visitors can actually see it.
 
@@ -126,6 +134,7 @@ Dot went live only after passing a set of real-world checks:
 - **Everyday questions.** Services, timing, what a first project includes, and which plan suits which business.
 - **Prices.** Dot gives only approved starting prices, and is clear that the final price is confirmed in writing.
 - **Off-topic and tricky questions.** He brings the conversation back politely, and passes on what he can't answer.
+- **Two languages.** Full conversations in English and Spanish, checking that Dot keeps what the visitor already said and that every button and notice follows the visitor's language.
 - **Attempts to get his instructions.** Asked for his "system prompt" or hidden rules, he declines and offers to help with the services.
 - **The whole journey.** Greeting, conversation, consent form, booking and the weekly summary, tested end to end on phone, tablet and laptop.
 - **Accessibility.** Automated accessibility checks run on every page of the website each time it changes, and the motion and contrast were checked by hand.
