@@ -1,6 +1,7 @@
+
 <div align="center">
 
-<h1><img src="media/dot-wave-v2.png" width="64" height="64" align="absmiddle" alt="Dot waving hello"> Meet Dot</h1>
+<h1><img src="media/dot-icon-v3.png" width="64" height="64" align="absmiddle" alt="Dot, a small light blue robot with a round antenna"> Meet Dot</h1>
 
 **A friendly AI assistant for a small business website.**
 Dot answers questions, shares starting prices, asks about your business and helps visitors book a call, with clear boundaries and privacy built in.
@@ -10,8 +11,8 @@ Dot answers questions, shares starting prices, asks about your business and help
 </div>
 
 <div align="center">
-<video src="https://github.com/user-attachments/assets/02584986-1a11-42dc-9b5c-cb6d709a87f6" width="400" controls></video>
-<br><sub>Meet Dot in 40 seconds (turn the sound on). Subtitles: <a href="media/meet-dot-video.srt">meet-dot-video.srt</a></sub>
+<video src="https://github.com/user-attachments/assets/33166cd9-2021-40de-b098-3b73e7acf25a" width="360" controls muted></video>
+<br><sub>Dot says hello. This is the same clip visitors see on the website.</sub>
 </div>
 
 ---
@@ -26,21 +27,17 @@ Dot is that assistant. He lives on my own website, and he is the working proof o
 
 This page shows the decisions behind Dot, how he was built and tested, and what he looks like in use. The code, the rules he follows and the server behind him stay private.
 
-<div align="center">
-<img src="media/dot-hello-v2.gif" width="420" alt="Dot hops, waves and says: Hi! I'm Dot. Got a question about your numbers?">
-</div>
-
 ---
 
 ## What Dot does
 
 <table>
 <tr>
-<td align="center" width="20%"><img src="media/phone-1-hello.jpg" width="170" alt="Dot greets the visitor on a phone"><br><b>Says hello</b><br><sub>Once per visit, never in the way</sub></td>
-<td align="center" width="20%"><img src="media/phone-2-asks.jpg" width="170" alt="Dot answers and asks what kind of business the visitor runs"><br><b>Asks first</b><br><sub>Understands the business before he recommends anything</sub></td>
-<td align="center" width="20%"><img src="media/phone-3-price.jpg" width="170" alt="Dot recommends a plan with its starting price and a button to book a call"><br><b>Starting prices</b><br><sub>Only approved prices, no pressure</sub></td>
-<td align="center" width="20%"><img src="media/phone-4-consent.jpg" width="170" alt="A separate form with a consent box for sending details to Gabriela"><br><b>Consent first</b><br><sub>Details go through a separate form</sub></td>
-<td align="center" width="20%"><img src="media/phone-5-boundaries.jpg" width="170" alt="Dot politely declines to share his instructions"><br><b>Clear boundaries</b><br><sub>Stays on topic, keeps his rules private</sub></td>
+<td align="center" width="20%"><img src="media/phone-hello-v3.jpg" width="170" alt="Dot waves from the corner of the page with a small message: Hi! I'm Dot. Got a question about your numbers?"><br><b>Says hello</b><br><sub>A wave and a short message, never in the way</sub></td>
+<td align="center" width="20%"><img src="media/phone-asks-v3.jpg" width="170" alt="Dot answers and asks what kind of business the visitor runs, with quick reply buttons"><br><b>Asks first</b><br><sub>Understands the business before he recommends anything</sub></td>
+<td align="center" width="20%"><img src="media/phone-price-v3.jpg" width="170" alt="Dot recommends the Snapshot Report with its starting price and a button to book a call"><br><b>Starting prices</b><br><sub>Only approved prices, no pressure</sub></td>
+<td align="center" width="20%"><img src="media/phone-consent-v3.jpg" width="170" alt="A separate form with a consent box for sending details to Gabriela"><br><b>Consent first</b><br><sub>Details go through a separate form</sub></td>
+<td align="center" width="20%"><img src="media/phone-boundaries-v3.jpg" width="170" alt="Dot politely declines to share his instructions and offers to help with the services"><br><b>Clear boundaries</b><br><sub>Stays on topic, keeps his rules private</sub></td>
 </tr>
 </table>
 
@@ -50,11 +47,6 @@ This page shows the decisions behind Dot, how he was built and tested, and what 
 - **Helps visitors book a call** straight into my calendar.
 - **Hands over to a person** when he doesn't have the answer, instead of guessing.
 - **Reports back** each week with counts only: how many conversations, and what people asked about.
-
-<div align="center">
-<img src="media/laptop-chat.jpg" width="820" alt="Dot's chat open on the website on a laptop, recommending a Snapshot Report with a button to book a call">
-<br><sub>On a laptop. The conversation uses an invented example business.</sub>
-</div>
 
 ---
 
@@ -85,7 +77,7 @@ Visitors read on their phones, so Dot answers in two or three sentences. He reco
 Dot replies in the language the visitor writes in, and his buttons, notices and contact form switch with him. Asked whether I work in Spanish, he answers plainly: yes, in Spanish and English.
 
 **9. For everyone who visits.**
-Dot works with a keyboard and on any screen size, and the text meets contrast standards. For visitors who prefer less motion, he stays still and shows a calm thinking pose instead of animations.
+Dot works with a keyboard and on any screen size, and the text meets contrast standards. For visitors who prefer less motion, he stays still as a single image instead of moving.
 
 ---
 
@@ -101,12 +93,15 @@ Dot works with a keyboard and on any screen size, and the text meets contrast st
 
 **Tested by a visitor's eyes.** Dot was then tried out the way a potential client would use him. That review led to shorter answers with a single recommendation, a clear answer about languages, buttons in the visitor's language, question cards that send their question straight away, and a "Want a Dot for your business?" option.
 
-**Giving Dot a face.** The first Dot was drawn in code. He became an illustrated character with a few small moments: a hop and a wave to say hello, an occasional blink, and a little moment of data magic while he works on an answer. That moment was slowed down after testing, so visitors can actually see it.
+**Giving Dot a face.** The first Dot was drawn in code. He then became an illustrated character with a hop, a wave and a small moment of data magic.
+
+**Bringing Dot to life.** Today's Dot moves naturally. I designed one approved image of him, and each of his movements is a short clip generated from that image with Meta's Muse Video 2 model, through its paid developer platform. The clips are used on the website exactly as they were generated: nothing is cut, retouched or re-coloured. The website decides when each clip plays, and everything around Dot (the circle he sits in, the chat bubbles, the glow on his antenna when he searches) is matched to the clips in the page's own design.
 
 <table>
 <tr>
-<td align="center"><img src="media/dot-before.jpg" width="260" alt="The earlier Dot, drawn in code"><br><sub>Before: drawn in code</sub></td>
-<td align="center"><img src="media/dot-after-v2.jpg" width="260" alt="Today's illustrated Dot, waving"><br><sub>Now: an illustrated character</sub></td>
+<td align="center"><img src="media/dot-before.jpg" width="220" alt="The first Dot, drawn in code"><br><sub>First: drawn in code</sub></td>
+<td align="center"><img src="media/dot-after-v2.jpg" width="220" alt="The illustrated Dot, waving"><br><sub>Then: an illustrated character</sub></td>
+<td align="center"><img src="media/dot-now-v3.jpg" width="220" alt="Today's Dot, a small light blue robot with a dark visor, glowing eyes and a round antenna"><br><sub>Now: brought to life with video</sub></td>
 </tr>
 </table>
 
@@ -114,16 +109,19 @@ Dot works with a keyboard and on any screen size, and the text meets contrast st
 
 <table>
 <tr>
-<td align="center"><img src="media/state-hello-v2.jpg" width="170" alt="Dot waving"><br><b>Says hello</b><br><sub>A hop and a wave</sub></td>
-<td align="center"><img src="media/state-blink-v2.jpg" width="170" alt="Dot blinking"><br><b>Feels alive</b><br><sub>An occasional blink</sub></td>
-<td align="center"><img src="media/state-working.jpg" width="170" alt="Dot holding a tablet with a rising chart"><br><b>Works it out</b><br><sub>Chart bars rise while he checks</sub></td>
-<td align="center"><img src="media/state-calm.jpg" width="170" alt="Dot in a calm, still thinking pose"><br><b>Calm mode</b><br><sub>For visitors who prefer less motion</sub></td>
+<td align="center" width="25%"><video src="https://github.com/user-attachments/assets/149b8f20-0cbc-4571-a967-8b17b3a49b66" width="200" controls muted></video><br><b>Feels alive</b><br><sub>Breathes, blinks and glances around</sub></td>
+<td align="center" width="25%"><video src="https://github.com/user-attachments/assets/33166cd9-2021-40de-b098-3b73e7acf25a" width="200" controls muted></video><br><b>Says hello</b><br><sub>Waves in time with his greeting, when the page opens and every 45 seconds while the chat is closed</sub></td>
+<td align="center" width="25%"><video src="https://github.com/user-attachments/assets/4d66bb65-9cfb-424b-8d31-791bbdef2b3c" width="200" controls muted></video><br><b>Searches</b><br><sub>Picks up a magnifying glass while his antenna lights up</sub></td>
+<td align="center" width="25%"><video src="https://github.com/user-attachments/assets/9bea7993-b1bb-4d01-8b53-67c6fce995a2" width="200" controls muted></video><br><b>Works it out</b><br><sub>Juggles chart cards while the answer is on its way</sub></td>
 </tr>
 </table>
 
-<div align="center">
-<img src="media/dot-magic-v2.gif" width="460" alt="Dot is checking: sparkles appear, the chart bars rise and an arrow draws upward">
-</div>
+<table>
+<tr>
+<td align="center"><img src="media/phone-checking-v3.jpg" width="170" alt="Dot juggling chart cards next to the words Dot is checking"><br><b>In the chat</b><br><sub>"Dot is checking"</sub></td>
+<td align="center"><img src="media/state-calm-v3.jpg" width="170" alt="Dot standing still"><br><b>Calm mode</b><br><sub>A single still image for visitors who prefer less motion</sub></td>
+</tr>
+</table>
 
 ---
 
@@ -137,13 +135,14 @@ Dot went live only after passing a set of real-world checks:
 - **Two languages.** Full conversations in English and Spanish, checking that Dot keeps what the visitor already said and that every button and notice follows the visitor's language.
 - **Attempts to get his instructions.** Asked for his "system prompt" or hidden rules, he declines and offers to help with the services.
 - **The whole journey.** Greeting, conversation, consent form, booking and the weekly summary, tested end to end on phone, tablet and laptop.
+- **Movement.** Every clip was reviewed frame by frame before it went live, and the greeting, searching and juggling were checked in real conversations on phone and laptop, including long answers and the calm mode.
 - **Accessibility.** Automated accessibility checks run on every page of the website each time it changes, and the motion and contrast were checked by hand.
 
 ---
 
 ## Want your own Dot?
 
-Dot was built for my business, and the same approach works for others: your own assistant with its own name, character, colours, personality, voice and waiting effect, configured only with your approved services, starting prices and rules, with the same privacy and consent standards. It is added to the website you already have. No rebuild needed.
+Dot was built for my business, and the same approach works for others: your own assistant with its own name, character, colours, personality, voice and movements, configured only with your approved services, starting prices and rules, with the same privacy and consent standards. It is added to the website you already have. No rebuild needed.
 
 Dot is the first assistant from VioPop, my studio for friendly AI assistants for small businesses.
 
@@ -155,4 +154,5 @@ I'm currently taking on a small number of founding clients.
 
 <sub>Gabriela Olivera · Data analyst · Mount Maunganui, New Zealand · [gabrielaolivera.nz](https://gabrielaolivera.nz)<br>
 The conversations shown use an invented example business. Dot is an AI assistant and can make mistakes; the final word on any price or plan is always confirmed in writing.<br>
-© 2026 Gabriela Olivera. All rights reserved. The character, images and video may not be reused without permission.</sub>
+Dot's movement clips were generated with Meta's Muse Video 2 model from an original image of Dot.<br>
+© 2026–2027 Gabriela Olivera. All rights reserved. The character, images and video may not be reused without permission.</sub>
