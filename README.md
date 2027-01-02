@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<h1><img src="media/dot-icon-v3.png" width="64" height="64" align="absmiddle" alt="Dot, a small light blue robot with a round antenna"> Meet Dot</h1>
+<h1><img src="media/dot-icon-white-v3.png" width="64" height="64" align="absmiddle" alt="Dot, a small light blue robot with a round antenna"> Meet Dot</h1>
 
 **A friendly AI assistant for a small business website.**
 Dot answers questions, shares starting prices, asks about your business and helps visitors book a call, with clear boundaries and privacy built in.
